@@ -1,9 +1,9 @@
 class Mssh < Formula
   desc "SSH Host & Key Manager CLI"
   homepage "https://github.com/odrwz/mssh"
-  url "https://raw.githubusercontent.com/odrwz/mssh/main/mssh?v=2.1.2"
-  sha256 "8cf237d59916bc8346f4237ebf0c63aa5fa5afa6f4a9f21d53af89986e75bbee"
-  version "2.1.2"
+  url "https://raw.githubusercontent.com/odrwz/mssh/main/mssh?v=2.2.0"
+  sha256 "725566de38984e14fec8a3a297c37503b4fd39cdc71b8068ccea89a01a7e3e92"
+  version "2.2.0"
 
   def install
     bin.install "mssh"
